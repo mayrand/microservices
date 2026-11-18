@@ -1,8 +1,6 @@
-version: "3.4"
-
 services:
   zookeeper:
-    image: docker.io/bitnami/zookeeper:3.9
+    image: docker.io/zookeeper:latest 
     container_name: zookeeper
     restart: always
     ports:
@@ -12,7 +10,7 @@ services:
     environment:
       - ALLOW_ANONYMOUS_LOGIN=yes
   kafka:
-    image: docker.io/bitnami/kafka:3.5
+    image: docker.io/apache/kafka:latest
     container_name: kafka
     ports:
       - "9092:9092"
@@ -36,6 +34,6 @@ volumes:
    
 networks:
   default:    
-    name: mydockernetwork
+    name: mynetwork
     external: true
     
