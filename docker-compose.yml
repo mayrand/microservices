@@ -25,7 +25,16 @@ services:
       - KAFKA_CFG_AUTO_CREATE_TOPICS_ENABLE=true
     depends_on:
       - zookeeper
-      
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2017-latest-ubuntu
+    container_name: mssql
+    restart: always
+    ports:
+      - "1433:1433"    
+    environment:
+      - ACCEPT_EULA=yes
+      - SA_PASSWORD=$$tr0ngS@P@ssw0rd02
+      - MSSQL_PID=Express
 volumes:
   zookeeper_data:
     driver: local
