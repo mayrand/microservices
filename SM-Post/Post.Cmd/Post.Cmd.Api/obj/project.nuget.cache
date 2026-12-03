@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9vfbT2OTG8Y=",
+  "success": true,
+  "projectFilePath": "C:\\code\\microservices\\SM-Post\\Post.Cmd\\Post.Cmd.Api\\Post.Cmd.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aoldak\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
