@@ -1,8 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "p4jAFyKpC8s=",
+  "dgSpecHash": "026yTpgn4zU=",
   "success": true,
   "projectFilePath": "C:\\code\\microservices\\SM-Post\\Post.Cmd\\Post.Cmd.Infrastracture\\Post.Cmd.Infrastracture.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\aoldak\\.nuget\\packages\\confluent.kafka\\2.16.0\\confluent.kafka.2.16.0.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\librdkafka.redist\\2.16.0\\librdkafka.redist.2.16.0.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\mongodb.bson\\3.14.1\\mongodb.bson.3.14.1.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\mongodb.driver\\3.14.1\\mongodb.driver.3.14.1.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\sharpcompress\\0.48.1\\sharpcompress.0.48.1.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\snappier\\1.3.1\\snappier.1.3.1.nupkg.sha512",
+    "C:\\Users\\aoldak\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
+  ],
   "logs": []
 }
